@@ -3,7 +3,7 @@ This is the place where you can store the knowledge generated during the Open Sp
 
 ## Sessions
 
-See [sample session]() for an example.
+See [sample session](https://github.com/I-TAKE-Unconference/openSpace/wiki/Sample-Session) for an example.
 
 ## Instructions
 
