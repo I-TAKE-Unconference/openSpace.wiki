@@ -1,5 +1,5 @@
 ## Context
-# 300 clients
+* 300 clients
 * One instance per client, deployed on the client site/server.
 * Continuous integration with Jenkins (build, findbugs, unit tests)
 * Automated deployment (scripts)
